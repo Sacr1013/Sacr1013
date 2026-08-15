@@ -22,7 +22,7 @@ De eso van mis dos historias favoritas:
 
 🌎 **ScoutOps — AgentX Hackathon de SoftServe, 91 equipos a nivel mundial.** Un sistema de triage de incidentes para equipos SRE. Construí la interfaz completa y la entrada multimodal del agente: texto, documentos y **voz** — esa última la propuse yo y la hice funcionar.
 
-En mi carrera cada semestre se entrega software a un cliente real. Por eso, además de programar, sé sentarme con alguien que no sabe explicar lo que necesita y convertir esa conversación en requisitos, arquitectura y entregas.
+También he entregado software a clientes reales — como un sistema de inventario que reemplazó un control en macros de Excel por trazabilidad completa — y me importa tanto cómo se ve un producto como cómo está construido por dentro.
 
 ---
 
