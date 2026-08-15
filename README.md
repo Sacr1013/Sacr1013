@@ -65,9 +65,9 @@ En mi carrera cada semestre se entrega software a un cliente real. Por eso, adem
 
 ## En qué ando ahora
 
-- 🛠️ Publicando aquí mis proyectos, uno a uno y con README decente.
+- 🛠️ Publicando aquí mis proyectos, uno a uno.
 - 🎓 8° semestre, habilitado para práctica profesional — buscando el equipo donde hacerla.
-- 🟩 Compromiso público: contribuir aquí todos los días. El gráfico de abajo es el testigo.
+  
 
 <p align="center">
   <img src="https://ghchart.rshah.org/2EA043/Sacr1013" alt="Contribuciones de Samuel" width="90%">
