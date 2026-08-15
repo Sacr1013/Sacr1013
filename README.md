@@ -1,3 +1,60 @@
+<h1 align="center">Hola, soy Samuel Cortés Rojas 👋</h1>
+
+<p align="center">
+  <b>Desarrollador Full Stack — Frontend & IA Aplicada</b><br>
+  Ingeniería Informática · UNAULA · Medellín, Colombia
+</p>
+
+---
+
+## Qué hago
+
+Me gusta construir la parte del software que la gente toca. Mi zona natural es el frontend — **React**, **Next.js**, **TypeScript** — pero construyo también el backend que lo alimenta, en **Python** con **FastAPI** y **Django** sobre **PostgreSQL**. Últimamente me obsesiona una pregunta concreta: cómo integrar IA en el punto exacto donde el usuario la usa, sin que se sienta como un chatbot pegado con cinta.
+
+De eso van mis dos historias favoritas:
+
+🏆 **GEOMED — 1° lugar, DataHack 2026.** Con datos abiertos de Medellín construimos una plataforma que no muestra un mapa bonito: responde dónde y cuándo intervenir la malla vial. Yo fui el responsable de toda la capa visual — los dashboards por zonas y el geovisor interactivo.
+
+🌎 **ScoutOps — AgentX Hackathon de SoftServe, 91 equipos a nivel mundial.** Un sistema de triage de incidentes para equipos SRE. Construí la interfaz completa y la entrada multimodal del agente: texto, documentos y **voz** — esa última la propuse yo y la hice funcionar.
+
+En mi carrera cada semestre se entrega software a un cliente real. Por eso, además de programar, sé sentarme con alguien que no sabe explicar lo que necesita y convertir esa conversación en requisitos, arquitectura y entregas.
+
+---
+
+## Stack
+
+| | |
+|---|---|
+| **Frontend** | React · Next.js · TypeScript · Tailwind CSS · Vite |
+| **Backend** | Python · FastAPI · Django · Node.js · C# |
+| **Datos** | PostgreSQL · SQL Server · MongoDB · SQL avanzado · pandas |
+| **IA** | Integración de LLMs · Gemini · OpenAI API · interfaces multimodales |
+| **Proceso** | Docker · Git · Scrum · Jira · Postman · pruebas funcionales |
+
+---
+
+## En qué ando ahora
+
+- 🛠️ Publicando aquí mis proyectos, uno a uno y con README decente.
+- 🧠 Construyendo un asistente RAG sobre documentos de un negocio real.
+- 🎓 8° semestre, habilitado para práctica profesional — buscando el equipo donde hacerla.
+- 🟩 Compromiso público: contribuir aquí todos los días. El gráfico de abajo es el testigo.
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2EA043/Sacr1013" alt="Contribuciones de Samuel" width="90%">
+</p>
+
+---
+
+## Proyectos
+
+| Proyecto | Qué resuelve | Stack |
+|---|---|---|
+| _En camino_ | | |
+
+---
+
+📩 **samuelcr0413@gmail.com** · [LinkedIn](https://linkedin.com/in/samuelcortesrojas)
 <h1 align="center">Samuel Cortés Rojas</h1>
 
 <p align="center">
