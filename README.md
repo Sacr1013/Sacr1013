@@ -75,12 +75,4 @@ También he entregado software a clientes reales — como un sistema de inventar
 
 ---
 
-## Proyectos
-
-| Proyecto | Qué resuelve | Stack |
-|---|---|---|
-| _En camino_ | | |
-
----
-
 <p align="center">📩 samuelcr0413@gmail.com · <a href="https://linkedin.com/in/samuelcortesrojas">LinkedIn</a></p>
